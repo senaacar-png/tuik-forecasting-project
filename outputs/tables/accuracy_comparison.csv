@@ -1,0 +1,11 @@
+"Method","Bias","MAD","MSE","MAPE","RSFE","Tracking_Signal","Next_Period_Forecast"
+"Naive Forecasting",3.253,5.7669,56.3769,8.0545,787.2143,136.5049,107.8854
+"Moving Average (w=12)",1.4559,5.3233,48.5709,7.011,352.3291,66.1862,109.8092
+"Weighted Moving Average",1.2183,5.7909,54.9479,7.5906,294.8248,50.9115,110.2832
+"Exponential Smoothing (alpha=0.232)",1.1464,5.7157,52.372,7.5879,291.1835,50.9446,109.1366
+"Trend-Adjusted ES",0.0113,5.3604,50.5763,7.2354,2.8579,0.5331,111.1623
+"Linear Trend Projection",0,5.793,57.4836,8.3257,0,0,112.3618
+"Seasonal Indices",0.0085,4.5897,36.5156,6.9023,2.1481,0.468,114.9599
+"Additive Decomposition",-0.0082,3.27,21.9109,4.5697,-1.9754,-0.6041,111.668
+"Multiplicative Decomposition",0.0028,2.9959,19.7516,4.1027,0.6751,0.2253,112.313
+"Regression with Trend and Seasonal Dummies",0,4.7739,39.1349,7.2058,0,0,114.1956
